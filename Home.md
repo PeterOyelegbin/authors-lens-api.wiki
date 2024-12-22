@@ -1,4 +1,4 @@
-# AuthorsLens
+## AuthorsLens
 A community where words come to life, providing an opportunity for hidden talented storytellers to showcase their skills. The initiative aims to identify and promote aspiring writers who have the potential to captivate an audience with their narratives. The community encourages storytellers to unleash their inner writing skills and express themselves, as we offer exposure to talented writers who may have previously gone unnoticed. The initiative seeks to provide a platform for emerging voices and to nurture the art of storytelling.
 
 
